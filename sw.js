@@ -1,5 +1,5 @@
-/* 비서실 서비스 워커 — build 20261220233707 */
-const CACHE = 'bi-seo-sil-20261220233707';
+/* 비서실 서비스 워커 — build 20261221233333 */
+const CACHE = 'bi-seo-sil-20261221233333';
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest', 'manifest.json',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-64.png'
